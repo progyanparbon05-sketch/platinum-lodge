@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Welcome to Platinum Lodge in Simalguri, Assam. Experience comfortable, luxurious, and budget-friendly stay with clean rooms, 24/7 service, and premium amenities. Book your stay now!">
+    <meta name="keywords" content="Platinum Lodge, Simalguri Lodge, Simalguri Hotel, Accommodation in Simalguri, Assam Hotel, Budget Hotel Simalguri, Luxury Stay Simalguri">
+    <meta name="author" content="Platinum Lodge">
+    <title>Platinum Lodge | Premium Stay in Simalguri, Assam</title>
+    
+    <!-- Open Graph Tags (SEO) -->
+    <meta property="og:title" content="Platinum Lodge | Premium Stay in Simalguri, Assam">
+    <meta property="og:description" content="Comfortable & Affordable Stay in Simalguri, Assam. Clean rooms, AC rooms, 24/7 support, and premium amenities.">
+    <meta property="og:image" content="assets/images/hero_bg.png">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Smooth Loading Animation -->
+    <div id="loader" class="loader-container">
+        <div class="loader-logo">
+            <span class="logo-gold">P</span>LATINUM
+        </div>
+        <div class="loader-line"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-gold">P</span>LATINUM <span class="logo-light">LODGE</span>
+            </a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <!-- Nav Links -->
+            <nav class="nav-links" id="nav-links">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About Us</a>
+                <a href="#rooms" class="nav-item">Rooms</a>
+                <a href="#facilities" class="nav-item">Facilities</a>
+                <a href="#gallery" class="nav-item">Gallery</a>
+                <a href="#testimonials" class="nav-item">Testimonials</a>
+                <a href="#contact" class="nav-item">Contact Us</a>
+                <button class="btn btn-gold btn-nav" onclick="openBookingModal()">Book Stay</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section" style="background-image: linear-gradient(rgba(10, 10, 12, 0.75), rgba(10, 10, 12, 0.85)), url('assets/images/hero_bg.png');">
+        <div class="hero-content">
+            <h1 class="hero-title animate-up">Welcome to <span class="text-gold">Platinum Lodge</span></h1>
+            <p class="hero-subtitle animate-up-delayed">Comfortable & Affordable Stay in Simalguri, Assam</p>
+            <div class="hero-buttons animate-up-delayed">
+                <button class="btn btn-gold" onclick="openBookingModal()">Book Now <i class="fas fa-calendar-alt"></i></button>
+                <a href="#contact" class="btn btn-outline">Contact Us <i class="fas fa-phone-alt"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down scroll-arrow"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">OUR LEGACY</span>
+                <h2>About Platinum Lodge</h2>
+                <div class="title-divider"></div>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-text-content">
+                    <p class="lead-text">Experience a fusion of genuine Assamese hospitality and modern comfort at the heart of Simalguri.</p>
+                    <p>Located dynamically in Simalguri, Sibsagar district of Assam, Platinum Lodge stands as a beacon of comfort and affordable luxury. Whether you are traveling for business, exploring the historic ruins of the Ahom Kingdom in nearby Sibsagar town, or transiting through Simalguri Junction, we provide a peaceful and secure haven for your stay.</p>
+                    <p>Our rooms are designed to deliver maximum comfort at pocket-friendly rates, making us the top choice for travelers, business executives, and families alike.</p>
+                </div>
+                <div class="about-features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i class="fas fa-bed"></i></div>
+                        <h3>Clean & Spacious Rooms</h3>
+                        <p>Immaculately clean suites, freshly laundered linens, and sanitised spaces.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i class="fas fa-wallet"></i></div>
+                        <h3>Budget-Friendly</h3>
+                        <p>Luxury and comfort tailored to fit your budget, with zero hidden charges.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <h3>Family Friendly</h3>
+                        <p>A warm, safe, and highly welcoming environment ideal for family stays.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="feature-card glass-panel">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>24/7 Dedicated Support</h3>
+                        <p>Our professional staff is available round-the-clock to fulfill your requests.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="rooms-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">ACCOMMODATION</span>
+                <h2>Our Premium Rooms</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Single Room -->
+                <div class="room-card glass-panel">
+                    <div class="room-image-wrapper">
+                        <img src="assets/images/room_single.png" alt="Single Room at Platinum Lodge">
+                        <span class="room-tag">Cozy & Quiet</span>
+                    </div>
+                    <div class="room-details">
+                        <h3>Single Room</h3>
+                        <p class="room-description">Perfect for solo travelers and business individuals looking for a quiet, highly comfortable stay. Features a comfy single bed, desk, and modern amenities.</p>
+                        <div class="room-meta">
+                            <span class="room-price"><strong class="price-gold">₹1,200</strong> / Night</span>
+                            <span class="room-occupancy"><i class="fas fa-user"></i> 1 Guest</span>
+                        </div>
+                        <button class="btn btn-gold btn-full-width" onclick="openBookingModal('Single Room')">Book Room</button>
+                    </div>
+                </div>
+
+                <!-- Double Room -->
+                <div class="room-card glass-panel">
+                    <div class="room-image-wrapper">
+                        <img src="assets/images/room_double.png" alt="Double Room at Platinum Lodge">
+                        <span class="room-tag">Popular Choice</span>
+                    </div>
+                    <div class="room-details">
+                        <h3>Double Room</h3>
+                        <p class="room-description">Spacious room featuring a comfortable double bed, ideal for couples, friends, or business partners. Offers stylish furnishings and essential luxury features.</p>
+                        <div class="room-meta">
+                            <span class="room-price"><strong class="price-gold">₹2,000</strong> / Night</span>
+                            <span class="room-occupancy"><i class="fas fa-users"></i> 2 Guests</span>
+                        </div>
+                        <button class="btn btn-gold btn-full-width" onclick="openBookingModal('Double Room')">Book Room</button>
+                    </div>
+                </div>
+
+                <!-- AC Room -->
+                <div class="room-card glass-panel">
+                    <div class="room-image-wrapper">
+                        <img src="assets/images/room_ac.png" alt="AC Room at Platinum Lodge">
+                        <span class="room-tag">Ultimate Luxury</span>
+                    </div>
+                    <div class="room-details">
+                        <h3>AC Room</h3>
+                        <p class="room-description">Premium air-conditioned suite offering the ultimate comfort in all seasons. Tastefully decorated with plush furnishings, flat-screen TV, and high-end bathroom amenities.</p>
+                        <div class="room-meta">
+                            <span class="room-price"><strong class="price-gold">₹2,800</strong> / Night</span>
+                            <span class="room-occupancy"><i class="fas fa-users"></i> 2-3 Guests</span>
+                        </div>
+                        <button class="btn btn-gold btn-full-width" onclick="openBookingModal('AC Room')">Book Room</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section id="facilities" class="facilities-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">OUR AMENITIES</span>
+                <h2>Lodge Facilities</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="facilities-grid">
+                <!-- Facility 1 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-wifi"></i></div>
+                    <h4>Free High-Speed WiFi</h4>
+                    <p>Stay connected with high-speed internet available throughout the lodge.</p>
+                </div>
+                <!-- Facility 2 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-toilet"></i></div>
+                    <h4>Attached Bathroom</h4>
+                    <p>Clean, fully-equipped private bathroom with modern sanitised fixtures.</p>
+                </div>
+                <!-- Facility 3 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-temperature-high"></i></div>
+                    <h4>Hot Water Geyser</h4>
+                    <p>Continuous hot water supply for refreshing showers anytime you need.</p>
+                </div>
+                <!-- Facility 4 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-snowflake"></i></div>
+                    <h4>Air Conditioning</h4>
+                    <p>Independently controlled air-conditioning units in our AC rooms.</p>
+                </div>
+                <!-- Facility 5 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-bed-pulse"></i></div>
+                    <h4>Comfortable Beds</h4>
+                    <p>Premium orthopaedic mattresses and fresh linens for sound sleep.</p>
+                </div>
+                <!-- Facility 6 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-car"></i></div>
+                    <h4>Secure Parking</h4>
+                    <p>Safe and spacious on-premise vehicle parking for all our guests.</p>
+                </div>
+                <!-- Facility 7 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-video"></i></div>
+                    <h4>CCTV Security</h4>
+                    <p>24/7 video surveillance in common areas ensuring maximum safety.</p>
+                </div>
+                <!-- Facility 8 -->
+                <div class="facility-item glass-panel">
+                    <div class="facility-icon-wrap"><i class="fas fa-clock"></i></div>
+                    <h4>24/7 Reception & Service</h4>
+                    <p>Always at your service. Friendly assistance at any hour of the day or night.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">VISUAL EXPERIENCE</span>
+                <h2>Gallery & Moments</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('assets/images/gallery_1.png', 'Modern Reception Lobby')">
+                    <img src="assets/images/gallery_1.png" alt="Lobby at Platinum Lodge">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Reception Lobby</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/gallery_2.png', 'Premium Dining Lounge')">
+                    <img src="assets/images/gallery_2.png" alt="Dining Area at Platinum Lodge">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Dining Lounge</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/gallery_3.png', 'Modern Clean Bathroom')">
+                    <img src="assets/images/gallery_3.png" alt="Bathroom Setup at Platinum Lodge">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Premium Bathroom</span>
+                    </div>
+                </div>
+                <div class="gallery-item" onclick="openLightbox('assets/images/gallery_4.png', 'Luxury Room Detail')">
+                    <img src="assets/images/gallery_4.png" alt="Suite Bed at Platinum Lodge">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Cozy Suite Bed</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal for Gallery -->
+    <div id="lightbox" class="lightbox-modal" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <img id="lightbox-img" src="" alt="Enlarged View">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">TESTIMONIALS</span>
+                <h2>What Our Guests Say</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card glass-panel animate-on-scroll">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Very comfortable stay in Simalguri! The lodge is extremely clean, and the staff are helpful. It's located very close to Simalguri junction which made my transit very easy. Super budget-friendly rates."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <h5 class="reviewer-name">Debajit Borah</h5>
+                            <span class="reviewer-loc">Guwahati, Assam</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card glass-panel animate-on-scroll">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"I stayed with my family in their AC Room during our trip to Sibsagar. The hospitality was top-notch. Clean sheets, attached clean bathroom, and geyser working perfectly. Highly recommended for families!"</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <h5 class="reviewer-name">Priyanka Gogoi</h5>
+                            <span class="reviewer-loc">Jorhat, Assam</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card glass-panel animate-on-scroll">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="review-text">"Great place for business trips. The WiFi speed is fast enough to work from the room. Secure parking area was a huge relief since I drove my own car. Responsive and polite reception desk."</p>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar"><i class="fas fa-user-circle"></i></div>
+                        <div>
+                            <h5 class="reviewer-name">Rajesh Sharma</h5>
+                            <span class="reviewer-loc">Kolkata, WB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag font-gold">GET IN TOUCH</span>
+                <h2>Contact Platinum Lodge</h2>
+                <div class="title-divider"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-panel glass-panel">
+                    <h3>Contact Information</h3>
+                    <p>Have questions or wish to book directly via phone? Drop by or get in touch with us anytime.</p>
+                    
+                    <div class="info-list">
+                        <div class="info-item">
+                            <i class="fas fa-map-marker-alt icon-gold"></i>
+                            <div>
+                                <h5>Location</h5>
+                                <p>Simalguri Town, near Railway Station, Sibsagar District, Assam - 785686</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-phone-alt icon-gold"></i>
+                            <div>
+                                <h5>Call Us</h5>
+                                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                                <p><a href="tel:+918765432109">+91 87654 32109</a></p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <i class="fas fa-envelope icon-gold"></i>
+                            <div>
+                                <h5>Email Us</h5>
+                                <p><a href="mailto:info@platinumlodge.com">info@platinumlodge.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct Connect Buttons -->
+                    <div class="contact-buttons-wrap">
+                        <a href="https://wa.me/919876543210?text=Hi%20Platinum%20Lodge,%20I'd%20like%20to%20inquire%20about%20room%20availability." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-direct">
+                            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-panel glass-panel">
+                    <h3>Send Us A Message</h3>
+                    <form id="contact-form" onsubmit="handleContactSubmit(event)">
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name <span class="text-gold">*</span></label>
+                                <input type="text" id="contact-name" name="name" required placeholder="e.g. Rahul Gogoi">
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email / Phone <span class="text-gold">*</span></label>
+                                <input type="text" id="contact-email" name="contact" required placeholder="e.g. rahul@gmail.com / 98765xxxxx">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="e.g. Room Inquiry / Bulk Booking">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message <span class="text-gold">*</span></label>
+                            <textarea id="contact-message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold btn-full-width" id="contact-submit-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div id="contact-success-msg" class="success-message-box hidden">
+                        <i class="fas fa-check-circle"></i> Thank you! Your message has been sent successfully. We will get back to you shortly.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map Location Embed -->
+            <div class="map-container glass-panel">
+                <h3>Our Location on Google Maps</h3>
+                <!-- Styled Map Placeholder / Iframe -->
+                <div class="iframe-wrapper">
+                    <!-- Standard Simalguri Location Iframe -->
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14170.803737666277!2d94.81432132338006!3d26.91295287625126!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x37473ba7ad412b1b%3A0xe54e66c6b4122d14!2sSimaluguri%2C%20Assam%20785686!5e0!3m2!1sen!2sin!4v1716900000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="450" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">
+                    <span class="logo-gold">P</span>LATINUM <span class="logo-light">LODGE</span>
+                </a>
+                <p>Delivering modern accommodation, premium comfort, and genuine hospitality in Simalguri, Assam. Stay comfortable, stay budget-friendly.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#rooms">Our Rooms</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Our Rooms</h4>
+                <ul>
+                    <li><a href="#rooms" onclick="openBookingModal('Single Room')">Single Room Suite</a></li>
+                    <li><a href="#rooms" onclick="openBookingModal('Double Room')">Double Room Suite</a></li>
+                    <li><a href="#rooms" onclick="openBookingModal('AC Room')">AC Premium Room</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; 2026 Platinum Lodge, Simalguri. All Rights Reserved.</p>
+                <p>Designed with <i class="fas fa-heart text-gold"></i> in Assam</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Room Booking Modal Popup -->
+    <div id="booking-modal" class="booking-modal-overlay">
+        <div class="booking-modal-card glass-panel">
+            <button class="modal-close-btn" onclick="closeBookingModal()" aria-label="Close booking modal">&times;</button>
+            <div class="modal-header">
+                <h2>Reserve Your Stay</h2>
+                <p>Platinum Lodge, Simalguri</p>
+                <div class="title-divider-modal"></div>
+            </div>
+            <form id="booking-form" onsubmit="handleBookingSubmit(event)">
+                <div class="form-group">
+                    <label for="booking-name">Full Name <span class="text-gold">*</span></label>
+                    <input type="text" id="booking-name" required placeholder="e.g. Debajit Borah">
+                </div>
+                
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="booking-phone">Phone Number <span class="text-gold">*</span></label>
+                        <input type="tel" id="booking-phone" required placeholder="e.g. +91 98765 43210">
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-email">Email Address</label>
+                        <input type="email" id="booking-email" placeholder="e.g. debajit@gmail.com">
+                    </div>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="booking-checkin">Check-In Date <span class="text-gold">*</span></label>
+                        <input type="date" id="booking-checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-checkout">Check-Out Date <span class="text-gold">*</span></label>
+                        <input type="date" id="booking-checkout" required>
+                    </div>
+                </div>
+
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label for="booking-roomtype">Room Type <span class="text-gold">*</span></label>
+                        <select id="booking-roomtype" required>
+                            <option value="">-- Choose Room Type --</option>
+                            <option value="Single Room">Single Room (₹1,200/night)</option>
+                            <option value="Double Room">Double Room (₹2,000/night)</option>
+                            <option value="AC Room">AC Room (₹2,800/night)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-guests">Number of Guests <span class="text-gold">*</span></label>
+                        <select id="booking-guests" required>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4+">4 or More Guests</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-notes">Special Requests / Notes</label>
+                    <textarea id="booking-notes" rows="2" placeholder="e.g. Early check-in, ground floor room, extra bed request..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-gold btn-full-width">Confirm Booking Request <i class="fas fa-check"></i></button>
+            </form>
+            <div id="booking-success-msg" class="success-message-box hidden">
+                <i class="fas fa-check-circle"></i>
+                <h4>Booking Request Received!</h4>
+                <p>We have received your booking details. Our front desk agent will call you within 15 minutes to confirm availability and finalize the reservation.</p>
+                <button class="btn btn-gold" onclick="closeBookingModal()" style="margin-top: 15px;">Ok, Got It</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Chat Button -->
+    <div class="whatsapp-chat-container" id="whatsapp-container">
+        <!-- Pulse ring animation -->
+        <div class="wa-pulse-ring"></div>
+        <button class="whatsapp-floating-btn" id="wa-btn" onclick="toggleWhatsAppChatBubble()" aria-label="Open WhatsApp chat window">
+            <i class="fab fa-whatsapp"></i>
+        </button>
+        
+        <!-- Live Chat Bubble -->
+        <div class="whatsapp-chat-bubble glass-panel hidden" id="wa-bubble">
+            <div class="wa-bubble-header">
+                <div class="wa-avatar-wrap">
+                    <i class="fab fa-whatsapp wa-avatar-icon"></i>
+                    <span class="online-indicator"></span>
+                </div>
+                <div class="wa-header-text">
+                    <h5>Platinum Lodge Support</h5>
+                    <span>Online | Typically responds in 2 mins</span>
+                </div>
+                <button class="wa-close-btn" onclick="toggleWhatsAppChatBubble()">&times;</button>
+            </div>
+            <div class="wa-bubble-body">
+                <div class="wa-message incoming">
+                    <span class="wa-sender">Front Desk</span>
+                    <p>Namaskar! 🙏 Welcome to Platinum Lodge, Simalguri. How can we help you with your booking today?</p>
+                    <span class="wa-time" id="wa-time-placeholder">23:15</span>
+                </div>
+            </div>
+            <div class="wa-bubble-footer">
+                <a href="https://wa.me/919876543210?text=Hello%20Platinum%20Lodge,%20I'd%20like%20to%20book%20a%20room." target="_blank" rel="noopener noreferrer" class="wa-send-btn">
+                    Start Chat <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
